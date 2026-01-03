@@ -53,7 +53,9 @@ const ProjectCard = ({ project }) => {
               whileHover={{ scale: 1.1 }}
               transition={{ duration: 0.2, ease: "easeOut" }}
             >
-              <p className="text-xs md:text-base">GitHub</p>
+              <p className="text-xs md:text-base">
+                {project.sourceLabel || "GitHub"}
+              </p>
               <FaGithub className="w-4 h-4" />
             </motion.a>
           )}
@@ -68,7 +70,9 @@ const ProjectCard = ({ project }) => {
               whileHover={{ scale: 1.1 }}
               transition={{ duration: 0.2, ease: "easeOut" }}
             >
-              <p className="text-xs md:text-base">Demo</p>
+              <p className="text-xs md:text-base">
+                {project.hrefLabel || "Demo"}
+              </p>
               <img src="arrow-up.png" alt="arrow" className="w-3 h-3" />
             </motion.a>
           )}
@@ -84,11 +88,13 @@ ProjectCard.propTypes = {
   project: PropTypes.shape({
     logo: PropTypes.string.isRequired,
     logoStyle: PropTypes.object.isRequired,
-    source: PropTypes.string.isRequired,
+    source: PropTypes.string,
+    sourceLabel: PropTypes.string,
     title: PropTypes.string.isRequired,
     desc: PropTypes.string.isRequired,
     subdesc: PropTypes.string.isRequired,
-    href: PropTypes.string.isRequired,
+    href: PropTypes.string,
+    hrefLabel: PropTypes.string,
     tags: PropTypes.arrayOf(
       PropTypes.shape({
         name: PropTypes.string.isRequired,

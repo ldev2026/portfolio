@@ -1,9 +1,7 @@
 import { LinearGradient } from "react-text-gradients";
 import { SocialIcon } from "react-social-icons/component";
-import "react-social-icons/instagram";
-import "react-social-icons/github";
+import "react-social-icons/mailto";
 import "react-social-icons/linkedin";
-import "react-social-icons/facebook";
 import MouseScroll from "../components/MouseScroll";
 import { socialLinks } from "../constants/data";
 import { motion } from "framer-motion";
@@ -31,7 +29,7 @@ const Hero = () => {
           <h2 className="md:text-5xl sm:text-4xl text-2xl font-medium text-white text-center">
             Hi, I am{" "}
             <LinearGradient gradient={["to left", "#ff9720 ,#fc0865"]}>
-              Anzhelika
+              Liang Zhang
             </LinearGradient>
           </h2>
           <h2
@@ -39,16 +37,14 @@ const Hero = () => {
 before:absolute before:inset-0 before:animate-typewriter before:bg-[#1a191e]
 after:absolute after:inset-0 after:w-[0.125em] after:animate-caret after:bg-white"
           >
-            Software Developer
+            Senior Full Stack Engineer
           </h2>
 
           <p className="max-w-4xl text-center justify-center text-white xl:text-xl md:text-lg sm:text-sm text-md">
-            I&apos;m a passionate software developer with expertise in web and
-            game development using JavaScript, TypeScript, C#, and Unity. I
-            build interactive experiences and web applications, leveraging both
-            front-end and back-end technologies. With a strong focus on clean
-            code, collaboration, and continuous learning, I strive to create
-            innovative solutions that enhance user experiences.
+            Full Stack Developer with 10+ years of experience in digital product
+            delivery and web-based software development. Experienced in
+            high-volume, low-latency distributed systems, microservices, and
+            cloud/on-prem deployments, with strong Agile and DevOps practices.
           </p>
         </div>
         <motion.div

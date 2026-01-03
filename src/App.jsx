@@ -3,6 +3,7 @@ import Navbar from "./components/Navbar";
 import Hero from "./sections/Hero";
 import Experience from "./sections/Experience";
 import Skills from "./sections/Skills";
+import Education from "./sections/Education";
 import Projects from "./sections/Projects";
 import Contact from "./sections/Contact";
 import StarCanvas from "./components/StarField";
@@ -16,6 +17,7 @@ export default function App() {
       <Hero />
       <Skills />
       <Experience />
+      <Education />
       <Projects />
       <Contact />
       <Footer />

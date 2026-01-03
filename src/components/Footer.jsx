@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { SocialIcon } from "react-social-icons";
+import { socialLinks } from "../constants/data";
 
 const Footer = () => {
   return (
@@ -11,23 +12,21 @@ const Footer = () => {
       viewport={{ once: true }}
     >
       <div className="mx-auto px-6">
-        {/* Separator Line */}
         <motion.div
           className="border-t border-gray-600 opacity-50 mb-6"
           initial={{ scaleX: 0 }}
           whileInView={{ scaleX: 1 }}
           transition={{ duration: 0.5, ease: "easeOut" }}
-        ></motion.div>
+        />
 
         <div className="flex flex-col sm:flex-row items-center justify-between">
-          {/* Left Section - Branding & Resume Button */}
           <motion.div
             className="flex flex-col sm:flex-row items-center gap-6"
             whileHover={{ scale: 1.05 }}
             transition={{ duration: 0.2, ease: "easeOut" }}
           >
             <a
-              href="resume_anzhelika_kostyuk.pdf"
+              href="LiangZhangResume.pdf"
               download
               target="_blank"
               rel="noopener noreferrer"
@@ -37,14 +36,8 @@ const Footer = () => {
             </a>
           </motion.div>
 
-          {/* Right Section - Social Icons */}
           <div className="flex gap-4 mt-4 sm:mt-0">
-            {[
-              "https://github.com/A-coderr",
-              "http://www.linkedin.com/in/anzhelika-kostyuk-a2b388194",
-              "https://www.instagram.com/a_akcio/?hl=en",
-              "https://www.facebook.com/profile.php?id=100011369881132",
-            ].map((url, index) => (
+            {socialLinks.map(({ url }, index) => (
               <motion.div
                 key={index}
                 whileHover={{ scale: 1.2 }}
@@ -61,9 +54,8 @@ const Footer = () => {
           </div>
         </div>
 
-        {/* Copyright */}
         <div className="text-center text-xs text-neutral-400 mt-6">
-          © {new Date().getFullYear()} Anzhelika Kostyuk. All rights reserved.
+          © {new Date().getFullYear()} Liang Zhang. All rights reserved.
         </div>
       </div>
     </motion.footer>
@@ -71,3 +63,4 @@ const Footer = () => {
 };
 
 export default Footer;
+

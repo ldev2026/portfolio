@@ -36,6 +36,20 @@ const ExperienceCard = ({ experience }) => {
         </p>
       </div>
 
+      {/* Duties */}
+      {experience.duties && experience.duties.length > 0 && (
+        <ul className="mt-4 list-disc ml-5 space-y-2">
+          {experience.duties.map((duty, index) => (
+            <li
+              key={index}
+              className="text-gray-400 text-xs md:text-sm font-medium"
+            >
+              {duty}
+            </li>
+          ))}
+        </ul>
+      )}
+
       {/* Technologies */}
       <div className="mt-4 flex flex-wrap gap-2">
         {experience.technologies.map((tech, index) => (
